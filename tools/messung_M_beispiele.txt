@@ -1,0 +1,9 @@
+seed 100000 zulässig bei 1.97 unzulässig bei 1.98 Mangel 0.56 kWh Fahrzeuge 2
+seed 100003 zulässig bei 1.86 unzulässig bei 1.87 Mangel 0.7 kWh Fahrzeuge 1
+seed 100006 zulässig bei 1.55 unzulässig bei 1.61 Mangel 0.08 kWh Fahrzeuge 1
+seed 100007 zulässig bei 1.73 unzulässig bei 1.74 Mangel 0.66 kWh Fahrzeuge 1
+seed 100009 zulässig bei 1.64 unzulässig bei 1.66 Mangel 0.65 kWh Fahrzeuge 2
+seed 100013 zulässig bei 1.58 unzulässig bei 1.6 Mangel 0.1 kWh Fahrzeuge 1
+seed 100014 zulässig bei 1.8 unzulässig bei 1.82 Mangel 0.17 kWh Fahrzeuge 1
+seed 100015 zulässig bei 1.63 unzulässig bei 1.64 Mangel 1.53 kWh Fahrzeuge 2
+seed 100018 zulässig bei 2.14 unzulässig bei 2.16 Mangel 0.13 kWh Fahrzeuge 1

@@ -1,0 +1,12 @@
+G: n=30, nacht, volatil, c=1,2, Vorlauf 4 h, 10 Flotten (SWEEP_SEEDS_MPC)
+  Fehler Ankunft 0 min, Energie 0 %, Reserve ρ=0 %, m=0 h: MPC zulässig 10/10, Kosten gegen LLF -15.5 %, LLF zulässig 10/10
+  Fehler Ankunft 0 min, Energie 0 %, Reserve ρ=5 %, m=1 h: MPC zulässig 10/10, Kosten gegen LLF -5.5 %, LLF zulässig 10/10
+  Fehler Ankunft 30 min, Energie 0 %, Reserve ρ=0 %, m=0 h: MPC zulässig 8/10, Kosten gegen LLF -15.3 %, LLF zulässig 10/10
+  Fehler Ankunft 30 min, Energie 0 %, Reserve ρ=5 %, m=1 h: MPC zulässig 10/10, Kosten gegen LLF -5.0 %, LLF zulässig 10/10
+  Fehler Ankunft 60 min, Energie 0 %, Reserve ρ=0 %, m=0 h: MPC zulässig 6/10, Kosten gegen LLF -15.6 %, LLF zulässig 10/10
+  Fehler Ankunft 60 min, Energie 0 %, Reserve ρ=5 %, m=1 h: MPC zulässig 10/10, Kosten gegen LLF -5.5 %, LLF zulässig 10/10
+  Fehler Ankunft 0 min, Energie 10 %, Reserve ρ=0 %, m=0 h: MPC zulässig 0/10, Kosten gegen LLF -17.5 %, LLF zulässig 10/10
+  Fehler Ankunft 0 min, Energie 10 %, Reserve ρ=5 %, m=1 h: MPC zulässig 10/10, Kosten gegen LLF -5.5 %, LLF zulässig 10/10
+  Fehler Ankunft 30 min, Energie 10 %, Reserve ρ=0 %, m=0 h: MPC zulässig 0/10, Kosten gegen LLF -17.3 %, LLF zulässig 10/10
+  Fehler Ankunft 30 min, Energie 10 %, Reserve ρ=5 %, m=1 h: MPC zulässig 10/10, Kosten gegen LLF -5.0 %, LLF zulässig 10/10
+  Fehler Ankunft 30 min, Energie 10 %, Reserve ρ=10 %, m=1 h: MPC zulässig 10/10, Kosten gegen LLF -1.2 %, LLF zulässig 10/10

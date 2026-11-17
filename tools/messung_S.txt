@@ -1,0 +1,4 @@
+S: Settings(n=30, family='nacht', sigma_h=1.5, price='volatil', c=1.1, w=0.0, lead_h=0.0, err_arr_min=0, err_dep_min=0, err_energy_pct=0, res_energy_pct=0, res_time_h=0, rule_view='LLF', seed=17)
+  Streuung 0.75 h: zulässig je Vorlauf {0.0: 0, 1.0: 9, 2.0: 10, 4.0: 10, 6.0: 10} (von 10), nötig 2.0 h, Verhältnis 2.6666666666666665
+  Streuung 1.5 h: zulässig je Vorlauf {0.0: 0, 1.0: 1, 2.0: 5, 4.0: 10, 6.0: 10} (von 10), nötig 4.0 h, Verhältnis 2.6666666666666665
+  Streuung 2.25 h: zulässig je Vorlauf {0.0: 0, 1.0: 0, 2.0: 1, 4.0: 7, 6.0: 10} (von 10), nötig 6.0 h, Verhältnis 2.6666666666666665

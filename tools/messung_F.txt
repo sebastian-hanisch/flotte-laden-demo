@@ -1,0 +1,8 @@
+F: {'c': 1.2, 'lead_h': 4.0, 'err_energy_pct': 10, 'family': 'nacht'}
+  Reserve ρ=0 %, m=0 h: MPC zulässig 0/10, Kosten gegen LLF -17.5 %, LLF zulässig 10/10
+  Reserve ρ=5 %, m=0 h: MPC zulässig 0/10, Kosten gegen LLF -13.4 %, LLF zulässig 10/10
+  Reserve ρ=10 %, m=0 h: MPC zulässig 1/10, Kosten gegen LLF -8.8 %, LLF zulässig 10/10
+  Reserve ρ=15 %, m=0 h: MPC zulässig 3/10, Kosten gegen LLF -4.3 %, LLF zulässig 10/10
+  Reserve ρ=5 %, m=1 h: MPC zulässig 10/10, Kosten gegen LLF -5.5 %, LLF zulässig 10/10
+  Reserve ρ=10 %, m=1 h: MPC zulässig 10/10, Kosten gegen LLF -1.4 %, LLF zulässig 10/10
+  Reserve ρ=20 %, m=1 h: MPC zulässig 10/10, Kosten gegen LLF -0.2 %, LLF zulässig 10/10

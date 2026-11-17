@@ -1,0 +1,9 @@
+R: Kippstelle = kleinstes w des Gitters, bei dem LLF im Mittel weniger Mehrkosten hat als die Preisregel (Gitter der w: C.W_GRID)
+  Standard (nacht, volatil, C_GRID, Seeds 100000..): Kippstelle 0.4; Mehrkosten bei w=0: FCFS 43.9%, EDD 37.9%, LLF 32.7%, PREIS 0.2%; bei w=0.3: FCFS 28.9%, EDD 21.4%, LLF 14.9%, PREIS 12.7%
+  feines c-Gitter 1,00..5,00 in 0,05: Kippstelle 0.4; Mehrkosten bei w=0: FCFS 41.7%, EDD 37.2%, LLF 33.7%, PREIS 0.2%; bei w=0.3: FCFS 26.3%, EDD 20.6%, LLF 16.1%, PREIS 10.5%
+  andere Seeds 200000..200019, C_GRID: Kippstelle 0.4; Mehrkosten bei w=0: FCFS 42.0%, EDD 37.1%, LLF 32.6%, PREIS 0.2%; bei w=0.3: FCFS 26.5%, EDD 20.4%, LLF 14.8%, PREIS 10.2%
+  andere Seeds, feines Gitter: Kippstelle 0.5; Mehrkosten bei w=0: FCFS 40.5%, EDD 36.5%, LLF 33.6%, PREIS 0.2%; bei w=0.3: FCFS 24.7%, EDD 19.7%, LLF 15.9%, PREIS 8.1%
+  gemischt, C_GRID: Kippstelle 0.4; Mehrkosten bei w=0: FCFS 46.5%, EDD 19.4%, LLF 12.3%, PREIS 0.8%; bei w=0.3: FCFS 53.4%, EDD 15.2%, LLF 5.6%, PREIS 5.2%
+  gemischt, feines Gitter: Kippstelle 0.4; Mehrkosten bei w=0: FCFS 43.7%, EDD 18.0%, LLF 13.0%, PREIS 0.8%; bei w=0.3: FCFS 48.6%, EDD 13.4%, LLF 6.4%, PREIS 4.3%
+  ruhig, C_GRID: Kippstelle 0.2; Mehrkosten bei w=0: FCFS 13.6%, EDD 13.0%, LLF 12.3%, PREIS 0.2%; bei w=0.3: FCFS 4.2%, EDD 1.6%, LLF 0.6%, PREIS 4.1%
+  ruhig, feines Gitter: Kippstelle 0.2; Mehrkosten bei w=0: FCFS 13.2%, EDD 12.8%, LLF 12.1%, PREIS 0.2%; bei w=0.3: FCFS 3.0%, EDD 1.3%, LLF 0.7%, PREIS 3.9%

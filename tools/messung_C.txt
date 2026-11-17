@@ -1,0 +1,7 @@
+C: Settings(n=30, family='nacht', sigma_h=1.5, price='volatil', c=1.1, w=0.0, lead_h=0.0, err_arr_min=0, err_dep_min=0, err_energy_pct=0, res_energy_pct=0, res_time_h=0, rule_view='LLF', seed=17)
+  LLF zulässig 10/10, unvermeidbarer Mangel Mittel 0.00 kWh
+  Vorlauf 0.0 h: MPC zulässig 0/10, Kosten gegen LLF Mittel -24.1 %, regelbedingter Mangel Mittel 169.48 kWh
+  Vorlauf 1.0 h: MPC zulässig 1/10, Kosten gegen LLF Mittel -14.9 %, regelbedingter Mangel Mittel 85.88 kWh
+  Vorlauf 2.0 h: MPC zulässig 5/10, Kosten gegen LLF Mittel -9.2 %, regelbedingter Mangel Mittel 21.61 kWh
+  Vorlauf 4.0 h: MPC zulässig 10/10, Kosten gegen LLF Mittel -9.1 %, regelbedingter Mangel Mittel 0.00 kWh
+  Vorlauf 6.0 h: MPC zulässig 10/10, Kosten gegen LLF Mittel -9.1 %, regelbedingter Mangel Mittel 0.00 kWh

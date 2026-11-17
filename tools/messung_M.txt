@@ -1,0 +1,5 @@
+M: n=30, Familie gemischt, Preis volatil, 20 Instanzen, Gitter 1,00..2,50 in 0,01
+  FCFS: Instanzen mit Verletzung 0/20, Gitterpunkte 0, größter Mangel dort 0.00 kWh
+  EDD: Instanzen mit Verletzung 0/20, Gitterpunkte 0, größter Mangel dort 0.00 kWh
+  LLF: Instanzen mit Verletzung 0/20, Gitterpunkte 0, größter Mangel dort 0.00 kWh
+  PREIS: Instanzen mit Verletzung 9/20, Gitterpunkte 52, größter Mangel dort 1.53 kWh
