@@ -1,7 +1,6 @@
 # Flotte laden: Anschlussgrenze, Leistungspreis, Vorlauf – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-flotte-laden-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-flotte-laden-demo.streamlit.app/)**
 
 Fall-Demo für die Website „Sebastian Hanisch – Operations Research und Machine Learning“ (`demos.html`, Themenseite Energie und Elektromobilität). Eine **Flotte** lädt über Nacht im Depot unter einer festen
 **Netzanschlussgrenze**; jedes Fahrzeug kommt zu einer anderen Zeit, braucht bis zur Abfahrt eine Energiemenge, der Strom kostet je Stunde etwas anderes, und auf die Spitze kann ein **Leistungspreis** kommen. Verglichen werden
