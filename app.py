@@ -87,7 +87,7 @@ with st.container(key="kopf"):
 st.markdown(
     """
 Ein Depot lädt über Nacht eine **Flotte** unter einer festen **Netzanschlussgrenze**: Jedes Fahrzeug kommt zu einer anderen Zeit, braucht bis zur Abfahrt eine Energiemenge, und der Strom kostet
-je Stunde etwas anderes; dazu kann ein **Leistungspreis** auf die Spitze kommen. Die Demo fragt: **Wie klein darf die Grenze sein, welche Ladereihenfolge hält sie ein, und was kostet es?**
+je Stunde etwas anderes; dazu kann ein **Leistungspreis** (Demand Charge) auf die Spitze kommen. Die Demo fragt: **Wie klein darf die Grenze sein, welche Ladereihenfolge hält sie ein, und was kostet es?**
 Unten stehen drei Kernfragen mit eigener Messung über 20 feste Zufalls-Seeds (die Vorausschau über die ersten 10): die Grenze, der Leistungspreis und der Vorlauf der Ankündigung.
 
 Am Ende der Seite: der **🔧 Methodenvergleich** (Regeln und exakter Plan), die **📐 Mathematische Formulierung** und die **⚠️ Annahmen und Grenzen** (alle Verteilungen sind angenommen).
@@ -242,7 +242,7 @@ st.caption("Links: Mehrkosten der Regeln gegen den exakten Plan; jede Regel beko
 
 st.subheader("3️⃣ Wie viel Vorlauf braucht die Ankündigung, und was kosten Fehler?")
 st.markdown(
-    f"Die **Vorausschau (MPC)** löst je Viertelstunde ein LP über alle Fahrzeuge, die sie schon kennt, und läuft nur mit den angekündigten Werten. Gemessen werden {len(C.SWEEP_SEEDS_MPC)} Flotten, "
+    f"Die **Vorausschau (Model Predictive Control, MPC)** löst je Viertelstunde ein LP über alle Fahrzeuge, die sie schon kennt, und läuft nur mit den angekündigten Werten. Gemessen werden {len(C.SWEEP_SEEDS_MPC)} Flotten, "
     f"Anschlussgrenze Faktor {E.de(settings.c, 2)}, Fehler und Reserve wie in der Seitenleiste. Die Messung löst je Flotte einige hundert LPs; deshalb startet sie auf Knopfdruck."
 )
 lead_key = dataclasses.replace(key, c=settings.c, err_arr_min=settings.err_arr_min, err_dep_min=settings.err_dep_min, err_energy_pct=settings.err_energy_pct,
@@ -344,7 +344,7 @@ Quelle $\\to$ Fahrzeug $i$ (Kapazität $e_i$), Fahrzeug $i \\to$ Viertelstunde $
 
 $$\\min \\; \\sum_{i}\\sum_{t} \\pi_t\\, \\Delta t\\, x_{it} + w\\,\\Lambda \\qquad \\text{mit} \\qquad \\sum_i x_{it} \\le \\Lambda \\le P \\ \\ \\forall t .$$
 
-**Spielraum** (die Größe, nach der LLF ordnet): $\\ell_i(t) = (d_i - t)\\,\\Delta t - r_i(t)/p_i$, mit $r_i(t)$ der noch fehlenden Energie von Fahrzeug $i$ zu Beginn von Viertelstunde $t$. Bei $\\ell_i(t) = 0$ muss das Fahrzeug
+**Spielraum** (Laxity; die Größe, nach der LLF ordnet): $\\ell_i(t) = (d_i - t)\\,\\Delta t - r_i(t)/p_i$, mit $r_i(t)$ der noch fehlenden Energie von Fahrzeug $i$ zu Beginn von Viertelstunde $t$. Bei $\\ell_i(t) = 0$ muss das Fahrzeug
 ab jetzt mit voller Leistung laden. Die Regeln, die Vorausschau und die Behandlung von Abweichungen der Wirklichkeit von der Ankündigung stehen oben im Methodenvergleich; der Formelblock beschreibt das vollständige
 Modell mit genauer Ankündigung.
 """

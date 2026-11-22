@@ -3,7 +3,7 @@
 **[→ Demo live ausprobieren](https://sebastianhanisch-flotte-laden-demo.streamlit.app/)**
 
 Fall-Demo für die Website „Sebastian Hanisch – Operations Research und Machine Learning“ (`demos.html`, Themenseite Energie und Elektromobilität). Eine **Flotte** lädt über Nacht im Depot unter einer festen
-**Netzanschlussgrenze**; jedes Fahrzeug kommt zu einer anderen Zeit, braucht bis zur Abfahrt eine Energiemenge, der Strom kostet je Stunde etwas anderes, und auf die Spitze kann ein **Leistungspreis** kommen. Verglichen werden
+**Netzanschlussgrenze**; jedes Fahrzeug kommt zu einer anderen Zeit, braucht bis zur Abfahrt eine Energiemenge, der Strom kostet je Stunde etwas anderes, und auf die Spitze kann ein **Leistungspreis** (Demand Charge) kommen. Verglichen werden
 vier Online-Regeln (sofort laden, früheste Abfahrt zuerst, geringster Spielraum zuerst, billigste Slots), eine Vorausschau mit angekündigten Ankünften und der exakte Plan als LP. Drei Kernfragen mit je einer Messung über feste
 Zufalls-Seeds: **Wie klein darf die Grenze sein? Was ändert ein Leistungspreis? Wie viel Vorlauf der Ankündigung braucht die Vorausschau, und was kosten Fehler?**
 
@@ -26,7 +26,7 @@ Die Leistung ist stetig, ohne Mindestleistung, das Laden darf unterbrochen werde
 (EUR je kW) kommt *w* mal die Spitze der Nacht dazu. Der Formelblock steht im Expander „📐 Mathematische Formulierung“ der App (mit Lesehilfe und Symboltabelle).
 
 Alle **Online-Regeln** sehen je Viertelstunde nur die schon angekommenen Fahrzeuge und planen mit den **angekündigten** Werten (Abfahrt, Energie), die von der Wirklichkeit abweichen dürfen; ob ein Fahrzeug schon voll ist, sehen sie.
-Die **Vorausschau (MPC)** kennt jedes Fahrzeug den gewählten Vorlauf vor seiner Ankunft.
+Die **Vorausschau (Model Predictive Control, MPC)** kennt jedes Fahrzeug den gewählten Vorlauf vor seiner Ankunft.
 
 ## Methodik
 
