@@ -112,7 +112,7 @@ Ursachen („Teilslot-Rundung“, „alle Fahrzeuge wählen dieselben billigen S
 - **Verdikte:** reine Funktionen in `fla_evaluation.py`, Schwellen und jede Zahl im Text an handgesetzten Werten (`tests/test_verdicts.py`), je Preset die Zählung im Verdikt (`test_jedes_preset_verdikt_nennt_nur_was_die_rechnung_zeigt`).
 - **Randfälle:** ein Fahrzeug, Gleichstand, Grenze genau P\*, riesige Grenze, alle Regler am Rand (`tests/test_edge_cases.py`).
 - **Presets, Layout, Oberfläche:** Presets vollständig und auf dem Raster der Regler; Schnellstart oben in der Seitenleiste, fester Kopf, aktives Preset hervorgehoben, jede Änderung eines Reglers hebt die Markierung auf; AppTest-Rauchtest (jeder Knopf, jeder Regler am Minimum und Maximum), Footer, Laufzeit-Importe, `modul_frisch` (eigene Testdatei).
-- 97 Tests insgesamt.
+- 102 Tests insgesamt.
 
 ## Dateistruktur
 

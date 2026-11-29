@@ -12,9 +12,13 @@ import dataclasses
 import pandas as pd
 import streamlit as st
 
+# ruff: noqa: E402  (die Hilfsimporte stehen absichtlich hinter dem ersten Aufruf von modul_frisch)
+import modul_frisch
+
+modul_frisch.aktualisieren(__file__)      # vor den Hilfsimporten: nach einem Update neu laden, bevor einzelne Namen importiert werden
+
 import fla_constants as C
 import fla_evaluation as E
-import modul_frisch
 from fla_layout import dunkles_design, kopf_css
 from fla_presets import (
     bounds,
@@ -34,7 +38,7 @@ from fla_visualization import (
     build_w_chart,
 )
 
-modul_frisch.aktualisieren(__file__)      # geänderte Hilfsmodule nach einem Update neu laden (Cloud behält sie sonst bis zum Neustart)
+modul_frisch.aktualisieren(__file__)      # zweiter Aufruf: Stand der eben erst geladenen Hilfsmodule merken
 
 st.set_page_config(page_title="Flotte laden – Sebastian Hanisch", layout="wide")
 
